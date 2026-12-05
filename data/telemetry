@@ -82,6 +82,8 @@ DOMAIN-SUFFIX,engagement-static.amplitude.com
 DOMAIN-SUFFIX,engagement-static.eu.amplitude.com
 DOMAIN-SUFFIX,extlog.snssdk.com
 DOMAIN-SUFFIX,fclog.baidu.com
+DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com
+DOMAIN-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de
 DOMAIN-SUFFIX,gs.amplitude.com
 DOMAIN-SUFFIX,gs.eu.amplitude.com
 DOMAIN-SUFFIX,h-adashx.ut.ele.me
@@ -203,6 +205,8 @@ DOMAIN,mc.yango.com
 DOMAIN,metrics.21-school.ru
 DOMAIN,metrika.kontur.ru
 DOMAIN,o1158394.ingest.us.sentry.io
+DOMAIN,o207216.ingest.sentry.io
+DOMAIN,o207216.ingest.us.sentry.io
 DOMAIN,o33249.ingest.sentry.io
 DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN,o4504926511693824.ingest.sentry.io
