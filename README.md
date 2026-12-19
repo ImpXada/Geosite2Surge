@@ -647,6 +647,7 @@ RULE-SET,https://raw.githubusercontent.com/ImpXada/Geosite2Surge/refs/heads/main
 | google-trust-services | https://raw.githubusercontent.com/ImpXada/Geosite2Surge/refs/heads/main/data/google-trust-services |
 | googlefcm | https://raw.githubusercontent.com/ImpXada/Geosite2Surge/refs/heads/main/data/googlefcm |
 | goproxy | https://raw.githubusercontent.com/ImpXada/Geosite2Surge/refs/heads/main/data/goproxy |
+| goqsystem | https://raw.githubusercontent.com/ImpXada/Geosite2Surge/refs/heads/main/data/goqsystem |
 | gracg | https://raw.githubusercontent.com/ImpXada/Geosite2Surge/refs/heads/main/data/gracg |
 | grafanalabs | https://raw.githubusercontent.com/ImpXada/Geosite2Surge/refs/heads/main/data/grafanalabs |
 | grapheneos | https://raw.githubusercontent.com/ImpXada/Geosite2Surge/refs/heads/main/data/grapheneos |
