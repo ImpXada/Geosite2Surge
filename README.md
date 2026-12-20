@@ -963,6 +963,7 @@ RULE-SET,https://raw.githubusercontent.com/ImpXada/Geosite2Surge/refs/heads/main
 | movefree | https://raw.githubusercontent.com/ImpXada/Geosite2Surge/refs/heads/main/data/movefree |
 | moxing | https://raw.githubusercontent.com/ImpXada/Geosite2Surge/refs/heads/main/data/moxing |
 | mozilla | https://raw.githubusercontent.com/ImpXada/Geosite2Surge/refs/heads/main/data/mozilla |
+| mrbeast | https://raw.githubusercontent.com/ImpXada/Geosite2Surge/refs/heads/main/data/mrbeast |
 | msi | https://raw.githubusercontent.com/ImpXada/Geosite2Surge/refs/heads/main/data/msi |
 | msn | https://raw.githubusercontent.com/ImpXada/Geosite2Surge/refs/heads/main/data/msn |
 | mts-ru | https://raw.githubusercontent.com/ImpXada/Geosite2Surge/refs/heads/main/data/mts-ru |
