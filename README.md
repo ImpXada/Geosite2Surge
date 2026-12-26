@@ -243,6 +243,7 @@ RULE-SET,https://raw.githubusercontent.com/ImpXada/Geosite2Surge/refs/heads/main
 | category-blog-cn | https://raw.githubusercontent.com/ImpXada/Geosite2Surge/refs/heads/main/data/category-blog-cn |
 | category-bourse-ir | https://raw.githubusercontent.com/ImpXada/Geosite2Surge/refs/heads/main/data/category-bourse-ir |
 | category-browser-!cn | https://raw.githubusercontent.com/ImpXada/Geosite2Surge/refs/heads/main/data/category-browser-!cn |
+| category-captcha | https://raw.githubusercontent.com/ImpXada/Geosite2Surge/refs/heads/main/data/category-captcha |
 | category-cas | https://raw.githubusercontent.com/ImpXada/Geosite2Surge/refs/heads/main/data/category-cas |
 | category-cdn-!cn | https://raw.githubusercontent.com/ImpXada/Geosite2Surge/refs/heads/main/data/category-cdn-!cn |
 | category-cdn-cn | https://raw.githubusercontent.com/ImpXada/Geosite2Surge/refs/heads/main/data/category-cdn-cn |
