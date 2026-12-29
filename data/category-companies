@@ -1169,6 +1169,7 @@ DOMAIN-SUFFIX,azurecosmosdb.info
 DOMAIN-SUFFIX,azurecosmosdb.net
 DOMAIN-SUFFIX,azurecr-test.cn
 DOMAIN-SUFFIX,azurecr.cn
+DOMAIN-SUFFIX,azurecr.io
 DOMAIN-SUFFIX,azuredatabricks.net
 DOMAIN-SUFFIX,azuredevopslaunch.com
 DOMAIN-SUFFIX,azuredigitaltwin.com
@@ -3312,6 +3313,7 @@ DOMAIN-SUFFIX,google-analytics.com
 DOMAIN-SUFFIX,google-syndication.com
 DOMAIN-SUFFIX,google.ad
 DOMAIN-SUFFIX,google.ae
+DOMAIN-SUFFIX,google.ai
 DOMAIN-SUFFIX,google.al
 DOMAIN-SUFFIX,google.am
 DOMAIN-SUFFIX,google.as
@@ -4104,6 +4106,7 @@ DOMAIN-SUFFIX,instanttelegram.com
 DOMAIN-SUFFIX,instaplayer.net
 DOMAIN-SUFFIX,instastyle.tv
 DOMAIN-SUFFIX,instgram.com
+DOMAIN-SUFFIX,int-azure-api.net
 DOMAIN-SUFFIX,intagram.com
 DOMAIN-SUFFIX,intagrm.com
 DOMAIN-SUFFIX,intc.com
@@ -5887,6 +5890,7 @@ DOMAIN-SUFFIX,reg.cloud
 DOMAIN-SUFFIX,reg.com
 DOMAIN-SUFFIX,reg.ru
 DOMAIN-SUFFIX,registeridm.com
+DOMAIN-SUFFIX,regprivate.ru
 DOMAIN-SUFFIX,relateiq.com
 DOMAIN-SUFFIX,renderingtoolkit.org
 DOMAIN-SUFFIX,renovacionoffice.com
@@ -6332,6 +6336,8 @@ DOMAIN-SUFFIX,summitceo.ru
 DOMAIN-SUFFIX,sun.com
 DOMAIN-SUFFIX,sundanceignite2016.com
 DOMAIN-SUFFIX,sundayready.com
+DOMAIN-SUFFIX,suno.ai
+DOMAIN-SUFFIX,suno.com
 DOMAIN-SUFFIX,supersrv.de
 DOMAIN-SUFFIX,support-uber.com
 DOMAIN-SUFFIX,supportfacebook.com
@@ -6899,6 +6905,7 @@ DOMAIN-SUFFIX,wifi-mx.com
 DOMAIN-SUFFIX,wifiman.com
 DOMAIN-SUFFIX,windows
 DOMAIN-SUFFIX,windows-int.net
+DOMAIN-SUFFIX,windows-ppe.net
 DOMAIN-SUFFIX,windows.com
 DOMAIN-SUFFIX,windows.net
 DOMAIN-SUFFIX,windows.nl
@@ -7349,11 +7356,16 @@ DOMAIN-SUFFIX,youtube.co.hu
 DOMAIN-SUFFIX,youtube.co.id
 DOMAIN-SUFFIX,youtube.co.il
 DOMAIN-SUFFIX,youtube.co.in
+DOMAIN-SUFFIX,youtube.co.it
 DOMAIN-SUFFIX,youtube.co.jp
 DOMAIN-SUFFIX,youtube.co.ke
 DOMAIN-SUFFIX,youtube.co.kr
 DOMAIN-SUFFIX,youtube.co.ma
+DOMAIN-SUFFIX,youtube.co.me
+DOMAIN-SUFFIX,youtube.co.ni
+DOMAIN-SUFFIX,youtube.co.nl
 DOMAIN-SUFFIX,youtube.co.nz
+DOMAIN-SUFFIX,youtube.co.rs
 DOMAIN-SUFFIX,youtube.co.th
 DOMAIN-SUFFIX,youtube.co.tz
 DOMAIN-SUFFIX,youtube.co.ug
@@ -7371,6 +7383,7 @@ DOMAIN-SUFFIX,youtube.com.bo
 DOMAIN-SUFFIX,youtube.com.br
 DOMAIN-SUFFIX,youtube.com.by
 DOMAIN-SUFFIX,youtube.com.co
+DOMAIN-SUFFIX,youtube.com.cy
 DOMAIN-SUFFIX,youtube.com.do
 DOMAIN-SUFFIX,youtube.com.ec
 DOMAIN-SUFFIX,youtube.com.ee
@@ -7384,6 +7397,7 @@ DOMAIN-SUFFIX,youtube.com.hn
 DOMAIN-SUFFIX,youtube.com.hr
 DOMAIN-SUFFIX,youtube.com.jm
 DOMAIN-SUFFIX,youtube.com.jo
+DOMAIN-SUFFIX,youtube.com.kh
 DOMAIN-SUFFIX,youtube.com.kw
 DOMAIN-SUFFIX,youtube.com.lb
 DOMAIN-SUFFIX,youtube.com.lv
@@ -7416,6 +7430,7 @@ DOMAIN-SUFFIX,youtube.cr
 DOMAIN-SUFFIX,youtube.cz
 DOMAIN-SUFFIX,youtube.de
 DOMAIN-SUFFIX,youtube.dk
+DOMAIN-SUFFIX,youtube.ec
 DOMAIN-SUFFIX,youtube.ee
 DOMAIN-SUFFIX,youtube.es
 DOMAIN-SUFFIX,youtube.fi
@@ -7424,8 +7439,10 @@ DOMAIN-SUFFIX,youtube.ge
 DOMAIN-SUFFIX,youtube.gr
 DOMAIN-SUFFIX,youtube.gt
 DOMAIN-SUFFIX,youtube.hk
+DOMAIN-SUFFIX,youtube.hn
 DOMAIN-SUFFIX,youtube.hr
 DOMAIN-SUFFIX,youtube.hu
+DOMAIN-SUFFIX,youtube.id
 DOMAIN-SUFFIX,youtube.ie
 DOMAIN-SUFFIX,youtube.in
 DOMAIN-SUFFIX,youtube.iq
@@ -7436,6 +7453,7 @@ DOMAIN-SUFFIX,youtube.jp
 DOMAIN-SUFFIX,youtube.kr
 DOMAIN-SUFFIX,youtube.kz
 DOMAIN-SUFFIX,youtube.la
+DOMAIN-SUFFIX,youtube.li
 DOMAIN-SUFFIX,youtube.lk
 DOMAIN-SUFFIX,youtube.lt
 DOMAIN-SUFFIX,youtube.lu
@@ -7477,6 +7495,7 @@ DOMAIN-SUFFIX,youtube.ua
 DOMAIN-SUFFIX,youtube.ug
 DOMAIN-SUFFIX,youtube.uy
 DOMAIN-SUFFIX,youtube.vn
+DOMAIN-SUFFIX,youtubebrandcast.com
 DOMAIN-SUFFIX,youtubecisco.com
 DOMAIN-SUFFIX,youtubeeducation.com
 DOMAIN-SUFFIX,youtubefanfest.com
@@ -7489,6 +7508,8 @@ DOMAIN-SUFFIX,youtubego.id
 DOMAIN-SUFFIX,youtubego.in
 DOMAIN-SUFFIX,youtubekids.com
 DOMAIN-SUFFIX,youtubemobilesupport.com
+DOMAIN-SUFFIX,youtubemusic.com
+DOMAIN-SUFFIX,youtubetv.com
 DOMAIN-SUFFIX,ypncdn.com
 DOMAIN-SUFFIX,yt.be
 DOMAIN-SUFFIX,ytimg.com
@@ -7581,6 +7602,7 @@ DOMAIN-WILDCARD,*.awsdns-cn-??.net
 DOMAIN-WILDCARD,*.awsdns-cn-??.top
 DOMAIN-WILDCARD,*.awsdns-cn-??.cn
 DOMAIN-WILDCARD,ewcdn?*.nowe.com
+DOMAIN-WILDCARD,productionresultssa?*.blob.core.windows.net
 DOMAIN-WILDCARD,r?*---sn-2x3?????.googlevideo.com
 DOMAIN-WILDCARD,r?*---sn-ni5?????.googlevideo.com
 DOMAIN-WILDCARD,r?*---sn-j5o?????.googlevideo.com

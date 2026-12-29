@@ -29,6 +29,7 @@ DOMAIN-SUFFIX,api-sr.eu.amplitude.com
 DOMAIN-SUFFIX,api.amplitude.com
 DOMAIN-SUFFIX,api.eu.amplitude.com
 DOMAIN-SUFFIX,api2.amplitude.com
+DOMAIN-SUFFIX,applicationinsights.azure.com
 DOMAIN-SUFFIX,applicationinsights.io
 DOMAIN-SUFFIX,applicationinsights.net
 DOMAIN-SUFFIX,applogcdn.com
@@ -92,7 +93,6 @@ DOMAIN-SUFFIX,h-adashx.ut.youku.com
 DOMAIN-SUFFIX,h-adashx4yt.ut.taobao.com
 DOMAIN-SUFFIX,htrace.wetvinfo.com
 DOMAIN-SUFFIX,ifacelog.iqiyi.com
-DOMAIN-SUFFIX,in.applicationinsights.azure.com
 DOMAIN-SUFFIX,insights-collector.gog.com
 DOMAIN-SUFFIX,lab.amplitude.com
 DOMAIN-SUFFIX,lab.eu.amplitude.com
@@ -155,6 +155,7 @@ DOMAIN-SUFFIX,stat.youku.com
 DOMAIN-SUFFIX,statis.api.3g.youku.com
 DOMAIN-SUFFIX,stats.music.xiaomi.com
 DOMAIN-SUFFIX,telemetry.microsoft.com
+DOMAIN-SUFFIX,tns-counter.ru
 DOMAIN-SUFFIX,tpstelemetry.tencent.com
 DOMAIN-SUFFIX,trace.qq.com
 DOMAIN-SUFFIX,tracking.mcdonalds.com.cn
@@ -170,6 +171,7 @@ DOMAIN-SUFFIX,v6-adashx.ut.youku.com
 DOMAIN-SUFFIX,volceapplog.com
 DOMAIN-SUFFIX,webvisor.com
 DOMAIN-SUFFIX,webvisor.org
+DOMAIN-SUFFIX,yadro.ru
 DOMAIN-SUFFIX,yandex-metrica.ru
 DOMAIN-SUFFIX,yandexmetrica.com
 DOMAIN-SUFFIX,zhihu-web-analytics.zhihu.com
@@ -181,7 +183,6 @@ DOMAIN,browser-intake-datadoghq.com
 DOMAIN,copilot-telemetry-service.githubusercontent.com
 DOMAIN,copilot-telemetry.githubusercontent.com
 DOMAIN,crashlyticsreports-pa.googleapis.com
-DOMAIN,dc.applicationinsights.azure.com
 DOMAIN,dc.services.visualstudio.com
 DOMAIN,disney.my.sentry.io
 DOMAIN,error-tracking.megamarket.tech
@@ -191,7 +192,6 @@ DOMAIN,firebaselogging.googleapis.com
 DOMAIN,http-intake.logs.us5.datadoghq.com
 DOMAIN,incoming-telemetry.thunderbird.net
 DOMAIN,incoming.telemetry.mozilla.org
-DOMAIN,live.applicationinsights.azure.com
 DOMAIN,log-sdk.gifshow.com
 DOMAIN,log.strm.yandex.ru
 DOMAIN,log3-applog-hl.fqnovel.com
@@ -207,6 +207,7 @@ DOMAIN,metrika.kontur.ru
 DOMAIN,o1158394.ingest.us.sentry.io
 DOMAIN,o207216.ingest.sentry.io
 DOMAIN,o207216.ingest.us.sentry.io
+DOMAIN,o30969.ingest.us.sentry.io
 DOMAIN,o33249.ingest.sentry.io
 DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN,o4504926511693824.ingest.sentry.io
