@@ -19,8 +19,10 @@ DOMAIN-SUFFIX,alog.umeng.com
 DOMAIN-SUFFIX,alog.umengcloud.com
 DOMAIN-SUFFIX,alogs.umeng.com
 DOMAIN-SUFFIX,alogus.umeng.com
+DOMAIN-SUFFIX,analytics-sg.tiktok.com
 DOMAIN-SUFFIX,analytics.163.com
 DOMAIN-SUFFIX,analytics.cloud.unity3d.com
+DOMAIN-SUFFIX,analytics.tiktok.com
 DOMAIN-SUFFIX,analytics.vpc.duolingo.com
 DOMAIN-SUFFIX,api-secure.amplitude.com
 DOMAIN-SUFFIX,api-secure.eu.amplitude.com
@@ -238,6 +240,8 @@ DOMAIN,stats.dev.telega.info
 DOMAIN,stats.rustore.ru
 DOMAIN,stats.telega.info
 DOMAIN,stats.vk-portal.net
+DOMAIN,stats.wordpress.com
+DOMAIN,stats.wp.com
 DOMAIN,tracing-http.megamarket.tech
 DOMAIN,update.crashlytics.com
 DOMAIN,web-analytics.wildberries.ru
